@@ -11,7 +11,7 @@ Bu proje, bir fotoğraf üzerinden insan vücudundaki eklem noktalarını tespit
 
 ## Proje Yapısı
 
-- `data/sample_images/`: Test için kullanılacak ön cephe fotoğraflar
+- `data/sample_images/`: Test için kullanılacak ön cephe fotoğraflar (test edeceğiniz fotoğrafı test.jpg diye kaydedin)
 - `output/`: İskelet ve ölçüm sonuçları çizilmiş çıktı görselleri
 - `src/pose_detector.py`: MediaPipe ile eklem noktalarını çıkarır
 - `src/leg_calculator.py`: Bacak uzunluklarını ve fark oranını hesaplar
